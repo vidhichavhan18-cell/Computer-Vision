@@ -1,11 +1,6 @@
 # Computer-Vision
 This repository explores Computer Vision, which enables machines to understand images and videos. It covers image enhancement, smoothing, and feature extraction using HOG and SIFT. Topics include YOLO and R-CNN object detection and optical flow motion estimation. It also includes object and facial expression recognition, plus a mini project.
 
-<h1 align="center">Computer Vision</h1>
-
-<p align="center"><b>Image Enhancement · Feature Extraction · Object Detection · Motion Estimation · Recognition</b></p>
-
----
 
 ## Practicals
 
